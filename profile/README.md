@@ -15,16 +15,6 @@ applications commonly need — and keep them small, idiomatic, and easy to adopt
 - **Examples and guides** — practical samples showing how to wire everything
   together.
 
-## Get involved
-
-Everything here is open source and built in the open.
-
-- **Use it** — add a library to your project and tell us what works or what's missing.
-- **Report it** — open an issue if you find a bug or have an idea.
-- **Build it** — pull requests are welcome; start a discussion or open an issue
-  before a larger change so we can agree on the shape first.
-- **Share it** — if you've built an extension for Helidon, we'd love to host it here.
-
 ## Links
 
 - Website: <https://helinest.dev>
